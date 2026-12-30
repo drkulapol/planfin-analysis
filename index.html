@@ -352,7 +352,7 @@ tbody tr.focus:hover td{background:var(--blue-soft)}
   <div class="c1">ออกแบบและพัฒนาโดย</div>
   <div class="c2">นายแพทย์กุลพล ตั้งรัตนาพิบูล</div>
   <div>นายแพทย์ชำนาญการ (ด้านเวชกรรม)</div>
-  <div>ปฏิบัติหน้าที่ผู้อำนวยการ<a href="https://www.songkwaehospital.com/" target="_blank" rel="noopener">โรงพยาบาลสองแคว</a> อำเภอสองแคว จังหวัดน่าน</div>
+  <div>ปฏิบัติหน้าที่ผู้อำนวยการ<a href="https://www.ckhospital.net/home/index.php" target="_blank" rel="noopener">โรงพยาบาลเชียงกลาง</a> อำเภอเชียงกลาง จังหวัดน่าน</div>
 </footer>
 </div>
 <div id="printArea"></div>
@@ -830,7 +830,7 @@ function toPdf(ex){
   for(const s of ex.sheets){if(s.pdf===false)continue;
     html+=`<h2>${esc(s.name)}</h2><table><thead><tr>${s.head.map((h,j)=>`<th class="${j<2?'l':''}">${esc(h)}</th>`).join('')}</tr></thead><tbody>`+
       s.rows.map((r,i)=>`<tr class="${s.cls?s.cls[i]:''}">${r.map((v,j)=>cell(v,j,s.head)).join('')}</tr>`).join('')+'</tbody></table>';}
-  html+=`<div class="pcredit">ออกแบบและพัฒนาโดย นายแพทย์กุลพล ตั้งรัตนาพิบูล นายแพทย์ชำนาญการ (ด้านเวชกรรม) ปฏิบัติหน้าที่ผู้อำนวยการโรงพยาบาลสองแคว อำเภอสองแคว จังหวัดน่าน</div>`;
+  html+=`<div class="pcredit">ออกแบบและพัฒนาโดย นายแพทย์กุลพล ตั้งรัตนาพิบูล นายแพทย์ชำนาญการ (ด้านเวชกรรม) ปฏิบัติหน้าที่ผู้อำนวยการโรงพยาบาลเชียงกลาง อำเภอเชียงกลาง จังหวัดน่าน</div>`;
   $('printArea').innerHTML=html;document.body.classList.add('printing');
   const done=()=>{document.body.classList.remove('printing');$('printArea').innerHTML='';window.removeEventListener('afterprint',done);};
   window.addEventListener('afterprint',done);setTimeout(()=>window.print(),50);
